@@ -1,0 +1,16 @@
+[
+  {
+    "barcode": "8901058862166",
+    "productName": "Maggi Noodles 70g",
+    "quantity": 50,
+    "purchasePrice": 12,
+    "sellingPrice": 15
+  },
+  {
+    "barcode": "8901491101198",
+    "productName": "Coca Cola 250ml",
+    "quantity": 25,
+    "purchasePrice": 16,
+    "sellingPrice": 20
+  }
+]

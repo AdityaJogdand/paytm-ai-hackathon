@@ -1,0 +1,2162 @@
+[
+  {
+    "date": "2025-12-01",
+    "gmv": 11708,
+    "transactionCount": 87,
+    "successfulTransactions": 85,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 65,
+      "wallet": 13,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-02",
+    "gmv": 10439,
+    "transactionCount": 88,
+    "successfulTransactions": 86,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 66,
+      "wallet": 13,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-03",
+    "gmv": 11583,
+    "transactionCount": 80,
+    "successfulTransactions": 78,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 60,
+      "wallet": 12,
+      "card": 8
+    }
+  },
+  {
+    "date": "2025-12-04",
+    "gmv": 12015,
+    "transactionCount": 77,
+    "successfulTransactions": 75,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 57,
+      "wallet": 11,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-05",
+    "gmv": 10158,
+    "transactionCount": 78,
+    "successfulTransactions": 76,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 58,
+      "wallet": 11,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-06",
+    "gmv": 11830,
+    "transactionCount": 74,
+    "successfulTransactions": 72,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 55,
+      "wallet": 11,
+      "card": 8
+    }
+  },
+  {
+    "date": "2025-12-07",
+    "gmv": 12126,
+    "transactionCount": 88,
+    "successfulTransactions": 86,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 66,
+      "wallet": 13,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-08",
+    "gmv": 12447,
+    "transactionCount": 79,
+    "successfulTransactions": 77,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 59,
+      "wallet": 11,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-09",
+    "gmv": 12263,
+    "transactionCount": 79,
+    "successfulTransactions": 77,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 59,
+      "wallet": 11,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-10",
+    "gmv": 10739,
+    "transactionCount": 87,
+    "successfulTransactions": 85,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 65,
+      "wallet": 13,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-11",
+    "gmv": 10919,
+    "transactionCount": 87,
+    "successfulTransactions": 85,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 65,
+      "wallet": 13,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-12",
+    "gmv": 11627,
+    "transactionCount": 79,
+    "successfulTransactions": 77,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 59,
+      "wallet": 11,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-13",
+    "gmv": 11279,
+    "transactionCount": 86,
+    "successfulTransactions": 84,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 64,
+      "wallet": 12,
+      "card": 10
+    }
+  },
+  {
+    "date": "2025-12-14",
+    "gmv": 12035,
+    "transactionCount": 71,
+    "successfulTransactions": 69,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 53,
+      "wallet": 10,
+      "card": 8
+    }
+  },
+  {
+    "date": "2025-12-15",
+    "gmv": 10493,
+    "transactionCount": 77,
+    "successfulTransactions": 75,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 57,
+      "wallet": 11,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-16",
+    "gmv": 12120,
+    "transactionCount": 72,
+    "successfulTransactions": 70,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 54,
+      "wallet": 10,
+      "card": 8
+    }
+  },
+  {
+    "date": "2025-12-17",
+    "gmv": 11928,
+    "transactionCount": 83,
+    "successfulTransactions": 81,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 62,
+      "wallet": 12,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-18",
+    "gmv": 11436,
+    "transactionCount": 89,
+    "successfulTransactions": 87,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 66,
+      "wallet": 13,
+      "card": 10
+    }
+  },
+  {
+    "date": "2025-12-19",
+    "gmv": 10830,
+    "transactionCount": 77,
+    "successfulTransactions": 75,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 57,
+      "wallet": 11,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-20",
+    "gmv": 12482,
+    "transactionCount": 86,
+    "successfulTransactions": 84,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 64,
+      "wallet": 12,
+      "card": 10
+    }
+  },
+  {
+    "date": "2025-12-21",
+    "gmv": 10472,
+    "transactionCount": 82,
+    "successfulTransactions": 80,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 61,
+      "wallet": 12,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-22",
+    "gmv": 11677,
+    "transactionCount": 79,
+    "successfulTransactions": 77,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 59,
+      "wallet": 11,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-23",
+    "gmv": 11078,
+    "transactionCount": 76,
+    "successfulTransactions": 74,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 57,
+      "wallet": 11,
+      "card": 8
+    }
+  },
+  {
+    "date": "2025-12-24",
+    "gmv": 10444,
+    "transactionCount": 82,
+    "successfulTransactions": 80,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 61,
+      "wallet": 12,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-25",
+    "gmv": 11811,
+    "transactionCount": 73,
+    "successfulTransactions": 71,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 54,
+      "wallet": 10,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-26",
+    "gmv": 10360,
+    "transactionCount": 71,
+    "successfulTransactions": 69,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 53,
+      "wallet": 10,
+      "card": 8
+    }
+  },
+  {
+    "date": "2025-12-27",
+    "gmv": 10493,
+    "transactionCount": 71,
+    "successfulTransactions": 69,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 53,
+      "wallet": 10,
+      "card": 8
+    }
+  },
+  {
+    "date": "2025-12-28",
+    "gmv": 10205,
+    "transactionCount": 78,
+    "successfulTransactions": 76,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 58,
+      "wallet": 11,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-29",
+    "gmv": 12093,
+    "transactionCount": 87,
+    "successfulTransactions": 85,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 65,
+      "wallet": 13,
+      "card": 9
+    }
+  },
+  {
+    "date": "2025-12-30",
+    "gmv": 12075,
+    "transactionCount": 89,
+    "successfulTransactions": 87,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 66,
+      "wallet": 13,
+      "card": 10
+    }
+  },
+  {
+    "date": "2025-12-31",
+    "gmv": 11369,
+    "transactionCount": 80,
+    "successfulTransactions": 78,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 60,
+      "wallet": 12,
+      "card": 8
+    }
+  },
+  {
+    "date": "2026-01-01",
+    "gmv": 11536,
+    "transactionCount": 87,
+    "successfulTransactions": 85,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 65,
+      "wallet": 13,
+      "card": 9
+    }
+  },
+  {
+    "date": "2026-01-02",
+    "gmv": 12475,
+    "transactionCount": 89,
+    "successfulTransactions": 87,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 66,
+      "wallet": 13,
+      "card": 10
+    }
+  },
+  {
+    "date": "2026-01-03",
+    "gmv": 10442,
+    "transactionCount": 79,
+    "successfulTransactions": 77,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 59,
+      "wallet": 11,
+      "card": 9
+    }
+  },
+  {
+    "date": "2026-01-04",
+    "gmv": 10525,
+    "transactionCount": 70,
+    "successfulTransactions": 68,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 52,
+      "wallet": 10,
+      "card": 8
+    }
+  },
+  {
+    "date": "2026-01-05",
+    "gmv": 10020,
+    "transactionCount": 74,
+    "successfulTransactions": 72,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 55,
+      "wallet": 11,
+      "card": 8
+    }
+  },
+  {
+    "date": "2026-01-06",
+    "gmv": 11540,
+    "transactionCount": 83,
+    "successfulTransactions": 81,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 62,
+      "wallet": 12,
+      "card": 9
+    }
+  },
+  {
+    "date": "2026-01-07",
+    "gmv": 10845,
+    "transactionCount": 77,
+    "successfulTransactions": 75,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 57,
+      "wallet": 11,
+      "card": 9
+    }
+  },
+  {
+    "date": "2026-01-08",
+    "gmv": 10628,
+    "transactionCount": 87,
+    "successfulTransactions": 85,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 65,
+      "wallet": 13,
+      "card": 9
+    }
+  },
+  {
+    "date": "2026-01-09",
+    "gmv": 11155,
+    "transactionCount": 80,
+    "successfulTransactions": 78,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 60,
+      "wallet": 12,
+      "card": 8
+    }
+  },
+  {
+    "date": "2026-01-10",
+    "gmv": 10267,
+    "transactionCount": 87,
+    "successfulTransactions": 85,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 65,
+      "wallet": 13,
+      "card": 9
+    }
+  },
+  {
+    "date": "2026-01-11",
+    "gmv": 11939,
+    "transactionCount": 70,
+    "successfulTransactions": 68,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 52,
+      "wallet": 10,
+      "card": 8
+    }
+  },
+  {
+    "date": "2026-01-12",
+    "gmv": 10959,
+    "transactionCount": 78,
+    "successfulTransactions": 76,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 58,
+      "wallet": 11,
+      "card": 9
+    }
+  },
+  {
+    "date": "2026-01-13",
+    "gmv": 11814,
+    "transactionCount": 86,
+    "successfulTransactions": 84,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 64,
+      "wallet": 12,
+      "card": 10
+    }
+  },
+  {
+    "date": "2026-01-14",
+    "gmv": 11876,
+    "transactionCount": 84,
+    "successfulTransactions": 82,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 63,
+      "wallet": 12,
+      "card": 9
+    }
+  },
+  {
+    "date": "2026-01-15",
+    "gmv": 11852,
+    "transactionCount": 78,
+    "successfulTransactions": 76,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 58,
+      "wallet": 11,
+      "card": 9
+    }
+  },
+  {
+    "date": "2026-01-16",
+    "gmv": 11354,
+    "transactionCount": 81,
+    "successfulTransactions": 79,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 60,
+      "wallet": 12,
+      "card": 9
+    }
+  },
+  {
+    "date": "2026-01-17",
+    "gmv": 12197,
+    "transactionCount": 77,
+    "successfulTransactions": 75,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 57,
+      "wallet": 11,
+      "card": 9
+    }
+  },
+  {
+    "date": "2026-01-18",
+    "gmv": 11175,
+    "transactionCount": 74,
+    "successfulTransactions": 72,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 55,
+      "wallet": 11,
+      "card": 8
+    }
+  },
+  {
+    "date": "2026-01-19",
+    "gmv": 10614,
+    "transactionCount": 81,
+    "successfulTransactions": 79,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 60,
+      "wallet": 12,
+      "card": 9
+    }
+  },
+  {
+    "date": "2026-01-20",
+    "gmv": 10568,
+    "transactionCount": 75,
+    "successfulTransactions": 73,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 56,
+      "wallet": 11,
+      "card": 8
+    }
+  },
+  {
+    "date": "2026-01-21",
+    "gmv": 11271,
+    "transactionCount": 74,
+    "successfulTransactions": 72,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 55,
+      "wallet": 11,
+      "card": 8
+    }
+  },
+  {
+    "date": "2026-01-22",
+    "gmv": 12131,
+    "transactionCount": 74,
+    "successfulTransactions": 72,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 55,
+      "wallet": 11,
+      "card": 8
+    }
+  },
+  {
+    "date": "2026-01-23",
+    "gmv": 11510,
+    "transactionCount": 74,
+    "successfulTransactions": 72,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 55,
+      "wallet": 11,
+      "card": 8
+    }
+  },
+  {
+    "date": "2026-01-24",
+    "gmv": 11425,
+    "transactionCount": 89,
+    "successfulTransactions": 87,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 66,
+      "wallet": 13,
+      "card": 10
+    }
+  },
+  {
+    "date": "2026-01-25",
+    "gmv": 12085,
+    "transactionCount": 75,
+    "successfulTransactions": 73,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 56,
+      "wallet": 11,
+      "card": 8
+    }
+  },
+  {
+    "date": "2026-01-26",
+    "gmv": 11114,
+    "transactionCount": 88,
+    "successfulTransactions": 86,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 66,
+      "wallet": 13,
+      "card": 9
+    }
+  },
+  {
+    "date": "2026-01-27",
+    "gmv": 11466,
+    "transactionCount": 82,
+    "successfulTransactions": 80,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 61,
+      "wallet": 12,
+      "card": 9
+    }
+  },
+  {
+    "date": "2026-01-28",
+    "gmv": 10258,
+    "transactionCount": 78,
+    "successfulTransactions": 76,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 58,
+      "wallet": 11,
+      "card": 9
+    }
+  },
+  {
+    "date": "2026-01-29",
+    "gmv": 10795,
+    "transactionCount": 76,
+    "successfulTransactions": 74,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 57,
+      "wallet": 11,
+      "card": 8
+    }
+  },
+  {
+    "date": "2026-01-30",
+    "gmv": 17714,
+    "transactionCount": 108,
+    "successfulTransactions": 105,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 81,
+      "wallet": 16,
+      "card": 11
+    }
+  },
+  {
+    "date": "2026-01-31",
+    "gmv": 15133,
+    "transactionCount": 113,
+    "successfulTransactions": 110,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 84,
+      "wallet": 16,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-02-01",
+    "gmv": 16582,
+    "transactionCount": 129,
+    "successfulTransactions": 126,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 96,
+      "wallet": 19,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-02-02",
+    "gmv": 16856,
+    "transactionCount": 109,
+    "successfulTransactions": 106,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 81,
+      "wallet": 16,
+      "card": 12
+    }
+  },
+  {
+    "date": "2026-02-03",
+    "gmv": 15720,
+    "transactionCount": 121,
+    "successfulTransactions": 118,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 90,
+      "wallet": 18,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-02-04",
+    "gmv": 17673,
+    "transactionCount": 113,
+    "successfulTransactions": 110,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 84,
+      "wallet": 16,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-02-05",
+    "gmv": 15341,
+    "transactionCount": 129,
+    "successfulTransactions": 126,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 96,
+      "wallet": 19,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-02-06",
+    "gmv": 16541,
+    "transactionCount": 106,
+    "successfulTransactions": 103,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 79,
+      "wallet": 15,
+      "card": 12
+    }
+  },
+  {
+    "date": "2026-02-07",
+    "gmv": 17404,
+    "transactionCount": 110,
+    "successfulTransactions": 107,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 82,
+      "wallet": 16,
+      "card": 12
+    }
+  },
+  {
+    "date": "2026-02-08",
+    "gmv": 18513,
+    "transactionCount": 127,
+    "successfulTransactions": 124,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 95,
+      "wallet": 19,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-02-09",
+    "gmv": 18941,
+    "transactionCount": 102,
+    "successfulTransactions": 99,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 76,
+      "wallet": 15,
+      "card": 11
+    }
+  },
+  {
+    "date": "2026-02-10",
+    "gmv": 17797,
+    "transactionCount": 111,
+    "successfulTransactions": 108,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 83,
+      "wallet": 16,
+      "card": 12
+    }
+  },
+  {
+    "date": "2026-02-11",
+    "gmv": 15335,
+    "transactionCount": 100,
+    "successfulTransactions": 98,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 75,
+      "wallet": 15,
+      "card": 10
+    }
+  },
+  {
+    "date": "2026-02-12",
+    "gmv": 15617,
+    "transactionCount": 126,
+    "successfulTransactions": 123,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 94,
+      "wallet": 18,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-02-13",
+    "gmv": 17586,
+    "transactionCount": 114,
+    "successfulTransactions": 111,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 85,
+      "wallet": 17,
+      "card": 12
+    }
+  },
+  {
+    "date": "2026-02-14",
+    "gmv": 17040,
+    "transactionCount": 110,
+    "successfulTransactions": 107,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 82,
+      "wallet": 16,
+      "card": 12
+    }
+  },
+  {
+    "date": "2026-02-15",
+    "gmv": 15328,
+    "transactionCount": 100,
+    "successfulTransactions": 98,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 75,
+      "wallet": 15,
+      "card": 10
+    }
+  },
+  {
+    "date": "2026-02-16",
+    "gmv": 16326,
+    "transactionCount": 110,
+    "successfulTransactions": 107,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 82,
+      "wallet": 16,
+      "card": 12
+    }
+  },
+  {
+    "date": "2026-02-17",
+    "gmv": 17015,
+    "transactionCount": 105,
+    "successfulTransactions": 102,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 78,
+      "wallet": 15,
+      "card": 12
+    }
+  },
+  {
+    "date": "2026-02-18",
+    "gmv": 17540,
+    "transactionCount": 100,
+    "successfulTransactions": 98,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 75,
+      "wallet": 15,
+      "card": 10
+    }
+  },
+  {
+    "date": "2026-02-19",
+    "gmv": 15326,
+    "transactionCount": 121,
+    "successfulTransactions": 118,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 90,
+      "wallet": 18,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-02-20",
+    "gmv": 17457,
+    "transactionCount": 103,
+    "successfulTransactions": 100,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 77,
+      "wallet": 15,
+      "card": 11
+    }
+  },
+  {
+    "date": "2026-02-21",
+    "gmv": 18908,
+    "transactionCount": 120,
+    "successfulTransactions": 117,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 90,
+      "wallet": 18,
+      "card": 12
+    }
+  },
+  {
+    "date": "2026-02-22",
+    "gmv": 16969,
+    "transactionCount": 120,
+    "successfulTransactions": 117,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 90,
+      "wallet": 18,
+      "card": 12
+    }
+  },
+  {
+    "date": "2026-02-23",
+    "gmv": 17910,
+    "transactionCount": 112,
+    "successfulTransactions": 109,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 84,
+      "wallet": 16,
+      "card": 12
+    }
+  },
+  {
+    "date": "2026-02-24",
+    "gmv": 17364,
+    "transactionCount": 113,
+    "successfulTransactions": 110,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 84,
+      "wallet": 16,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-02-25",
+    "gmv": 16568,
+    "transactionCount": 129,
+    "successfulTransactions": 126,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 96,
+      "wallet": 19,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-02-26",
+    "gmv": 16167,
+    "transactionCount": 114,
+    "successfulTransactions": 111,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 85,
+      "wallet": 17,
+      "card": 12
+    }
+  },
+  {
+    "date": "2026-02-27",
+    "gmv": 18888,
+    "transactionCount": 104,
+    "successfulTransactions": 101,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 78,
+      "wallet": 15,
+      "card": 11
+    }
+  },
+  {
+    "date": "2026-02-28",
+    "gmv": 17675,
+    "transactionCount": 126,
+    "successfulTransactions": 123,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 94,
+      "wallet": 18,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-03-01",
+    "gmv": 9282,
+    "transactionCount": 57,
+    "successfulTransactions": 55,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 42,
+      "wallet": 8,
+      "card": 7
+    }
+  },
+  {
+    "date": "2026-03-02",
+    "gmv": 7358,
+    "transactionCount": 50,
+    "successfulTransactions": 49,
+    "failedTransactions": 1,
+    "paymentSplit": {
+      "upi": 37,
+      "wallet": 7,
+      "card": 6
+    }
+  },
+  {
+    "date": "2026-03-03",
+    "gmv": 8293,
+    "transactionCount": 63,
+    "successfulTransactions": 61,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 47,
+      "wallet": 9,
+      "card": 7
+    }
+  },
+  {
+    "date": "2026-03-04",
+    "gmv": 7928,
+    "transactionCount": 65,
+    "successfulTransactions": 63,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 48,
+      "wallet": 9,
+      "card": 8
+    }
+  },
+  {
+    "date": "2026-03-05",
+    "gmv": 7134,
+    "transactionCount": 60,
+    "successfulTransactions": 58,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 45,
+      "wallet": 9,
+      "card": 6
+    }
+  },
+  {
+    "date": "2026-03-06",
+    "gmv": 9108,
+    "transactionCount": 68,
+    "successfulTransactions": 66,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 51,
+      "wallet": 10,
+      "card": 7
+    }
+  },
+  {
+    "date": "2026-03-07",
+    "gmv": 9416,
+    "transactionCount": 69,
+    "successfulTransactions": 67,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 51,
+      "wallet": 10,
+      "card": 8
+    }
+  },
+  {
+    "date": "2026-03-08",
+    "gmv": 8169,
+    "transactionCount": 52,
+    "successfulTransactions": 50,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 39,
+      "wallet": 7,
+      "card": 6
+    }
+  },
+  {
+    "date": "2026-03-09",
+    "gmv": 7248,
+    "transactionCount": 66,
+    "successfulTransactions": 64,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 49,
+      "wallet": 9,
+      "card": 8
+    }
+  },
+  {
+    "date": "2026-03-10",
+    "gmv": 9009,
+    "transactionCount": 66,
+    "successfulTransactions": 64,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 49,
+      "wallet": 9,
+      "card": 8
+    }
+  },
+  {
+    "date": "2026-03-11",
+    "gmv": 8850,
+    "transactionCount": 59,
+    "successfulTransactions": 57,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 44,
+      "wallet": 8,
+      "card": 7
+    }
+  },
+  {
+    "date": "2026-03-12",
+    "gmv": 9422,
+    "transactionCount": 53,
+    "successfulTransactions": 51,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 39,
+      "wallet": 7,
+      "card": 7
+    }
+  },
+  {
+    "date": "2026-03-13",
+    "gmv": 7910,
+    "transactionCount": 54,
+    "successfulTransactions": 52,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 40,
+      "wallet": 8,
+      "card": 6
+    }
+  },
+  {
+    "date": "2026-03-14",
+    "gmv": 8201,
+    "transactionCount": 60,
+    "successfulTransactions": 58,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 45,
+      "wallet": 9,
+      "card": 6
+    }
+  },
+  {
+    "date": "2026-03-15",
+    "gmv": 7719,
+    "transactionCount": 59,
+    "successfulTransactions": 57,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 44,
+      "wallet": 8,
+      "card": 7
+    }
+  },
+  {
+    "date": "2026-03-16",
+    "gmv": 7432,
+    "transactionCount": 61,
+    "successfulTransactions": 59,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 45,
+      "wallet": 9,
+      "card": 7
+    }
+  },
+  {
+    "date": "2026-03-17",
+    "gmv": 8484,
+    "transactionCount": 63,
+    "successfulTransactions": 61,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 47,
+      "wallet": 9,
+      "card": 7
+    }
+  },
+  {
+    "date": "2026-03-18",
+    "gmv": 9474,
+    "transactionCount": 60,
+    "successfulTransactions": 58,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 45,
+      "wallet": 9,
+      "card": 6
+    }
+  },
+  {
+    "date": "2026-03-19",
+    "gmv": 9062,
+    "transactionCount": 56,
+    "successfulTransactions": 54,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 42,
+      "wallet": 8,
+      "card": 6
+    }
+  },
+  {
+    "date": "2026-03-20",
+    "gmv": 8310,
+    "transactionCount": 55,
+    "successfulTransactions": 53,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 41,
+      "wallet": 8,
+      "card": 6
+    }
+  },
+  {
+    "date": "2026-03-21",
+    "gmv": 8882,
+    "transactionCount": 63,
+    "successfulTransactions": 61,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 47,
+      "wallet": 9,
+      "card": 7
+    }
+  },
+  {
+    "date": "2026-03-22",
+    "gmv": 8956,
+    "transactionCount": 62,
+    "successfulTransactions": 60,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 46,
+      "wallet": 9,
+      "card": 7
+    }
+  },
+  {
+    "date": "2026-03-23",
+    "gmv": 8222,
+    "transactionCount": 52,
+    "successfulTransactions": 50,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 39,
+      "wallet": 7,
+      "card": 6
+    }
+  },
+  {
+    "date": "2026-03-24",
+    "gmv": 7066,
+    "transactionCount": 68,
+    "successfulTransactions": 66,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 51,
+      "wallet": 10,
+      "card": 7
+    }
+  },
+  {
+    "date": "2026-03-25",
+    "gmv": 7715,
+    "transactionCount": 63,
+    "successfulTransactions": 61,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 47,
+      "wallet": 9,
+      "card": 7
+    }
+  },
+  {
+    "date": "2026-03-26",
+    "gmv": 8714,
+    "transactionCount": 67,
+    "successfulTransactions": 65,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 50,
+      "wallet": 10,
+      "card": 7
+    }
+  },
+  {
+    "date": "2026-03-27",
+    "gmv": 8724,
+    "transactionCount": 57,
+    "successfulTransactions": 55,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 42,
+      "wallet": 8,
+      "card": 7
+    }
+  },
+  {
+    "date": "2026-03-28",
+    "gmv": 7546,
+    "transactionCount": 56,
+    "successfulTransactions": 54,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 42,
+      "wallet": 8,
+      "card": 6
+    }
+  },
+  {
+    "date": "2026-03-29",
+    "gmv": 8948,
+    "transactionCount": 60,
+    "successfulTransactions": 58,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 45,
+      "wallet": 9,
+      "card": 6
+    }
+  },
+  {
+    "date": "2026-03-30",
+    "gmv": 9463,
+    "transactionCount": 55,
+    "successfulTransactions": 53,
+    "failedTransactions": 2,
+    "paymentSplit": {
+      "upi": 41,
+      "wallet": 8,
+      "card": 6
+    }
+  },
+  {
+    "date": "2026-03-31",
+    "gmv": 16011,
+    "transactionCount": 133,
+    "successfulTransactions": 130,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 99,
+      "wallet": 19,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-04-01",
+    "gmv": 17736,
+    "transactionCount": 131,
+    "successfulTransactions": 128,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 98,
+      "wallet": 19,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-04-02",
+    "gmv": 17497,
+    "transactionCount": 130,
+    "successfulTransactions": 127,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 97,
+      "wallet": 19,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-04-03",
+    "gmv": 17435,
+    "transactionCount": 148,
+    "successfulTransactions": 145,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 111,
+      "wallet": 22,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-04-04",
+    "gmv": 19410,
+    "transactionCount": 122,
+    "successfulTransactions": 119,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 91,
+      "wallet": 18,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-04-05",
+    "gmv": 16101,
+    "transactionCount": 124,
+    "successfulTransactions": 121,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 93,
+      "wallet": 18,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-04-06",
+    "gmv": 17221,
+    "transactionCount": 145,
+    "successfulTransactions": 142,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 108,
+      "wallet": 21,
+      "card": 16
+    }
+  },
+  {
+    "date": "2026-04-07",
+    "gmv": 19488,
+    "transactionCount": 148,
+    "successfulTransactions": 145,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 111,
+      "wallet": 22,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-04-08",
+    "gmv": 20971,
+    "transactionCount": 138,
+    "successfulTransactions": 135,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 103,
+      "wallet": 20,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-04-09",
+    "gmv": 17158,
+    "transactionCount": 146,
+    "successfulTransactions": 143,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 109,
+      "wallet": 21,
+      "card": 16
+    }
+  },
+  {
+    "date": "2026-04-10",
+    "gmv": 18675,
+    "transactionCount": 126,
+    "successfulTransactions": 123,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 94,
+      "wallet": 18,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-04-11",
+    "gmv": 20483,
+    "transactionCount": 122,
+    "successfulTransactions": 119,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 91,
+      "wallet": 18,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-04-12",
+    "gmv": 17879,
+    "transactionCount": 124,
+    "successfulTransactions": 121,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 93,
+      "wallet": 18,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-04-13",
+    "gmv": 16259,
+    "transactionCount": 133,
+    "successfulTransactions": 130,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 99,
+      "wallet": 19,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-04-14",
+    "gmv": 17374,
+    "transactionCount": 124,
+    "successfulTransactions": 121,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 93,
+      "wallet": 18,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-04-15",
+    "gmv": 18776,
+    "transactionCount": 130,
+    "successfulTransactions": 127,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 97,
+      "wallet": 19,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-04-16",
+    "gmv": 20621,
+    "transactionCount": 144,
+    "successfulTransactions": 141,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 108,
+      "wallet": 21,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-04-17",
+    "gmv": 17048,
+    "transactionCount": 147,
+    "successfulTransactions": 144,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 110,
+      "wallet": 22,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-04-18",
+    "gmv": 19234,
+    "transactionCount": 143,
+    "successfulTransactions": 140,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 107,
+      "wallet": 21,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-04-19",
+    "gmv": 18812,
+    "transactionCount": 124,
+    "successfulTransactions": 121,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 93,
+      "wallet": 18,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-04-20",
+    "gmv": 20868,
+    "transactionCount": 131,
+    "successfulTransactions": 128,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 98,
+      "wallet": 19,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-04-21",
+    "gmv": 16726,
+    "transactionCount": 127,
+    "successfulTransactions": 124,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 95,
+      "wallet": 19,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-04-22",
+    "gmv": 19754,
+    "transactionCount": 147,
+    "successfulTransactions": 144,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 110,
+      "wallet": 22,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-04-23",
+    "gmv": 17136,
+    "transactionCount": 123,
+    "successfulTransactions": 120,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 92,
+      "wallet": 18,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-04-24",
+    "gmv": 17249,
+    "transactionCount": 137,
+    "successfulTransactions": 134,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 102,
+      "wallet": 20,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-04-25",
+    "gmv": 16794,
+    "transactionCount": 130,
+    "successfulTransactions": 127,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 97,
+      "wallet": 19,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-04-26",
+    "gmv": 16903,
+    "transactionCount": 147,
+    "successfulTransactions": 144,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 110,
+      "wallet": 22,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-04-27",
+    "gmv": 18429,
+    "transactionCount": 146,
+    "successfulTransactions": 143,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 109,
+      "wallet": 21,
+      "card": 16
+    }
+  },
+  {
+    "date": "2026-04-28",
+    "gmv": 18303,
+    "transactionCount": 148,
+    "successfulTransactions": 145,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 111,
+      "wallet": 22,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-04-29",
+    "gmv": 19630,
+    "transactionCount": 147,
+    "successfulTransactions": 144,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 110,
+      "wallet": 22,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-04-30",
+    "gmv": 20524,
+    "transactionCount": 146,
+    "successfulTransactions": 143,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 109,
+      "wallet": 21,
+      "card": 16
+    }
+  },
+  {
+    "date": "2026-05-01",
+    "gmv": 20399,
+    "transactionCount": 145,
+    "successfulTransactions": 142,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 108,
+      "wallet": 21,
+      "card": 16
+    }
+  },
+  {
+    "date": "2026-05-02",
+    "gmv": 19280,
+    "transactionCount": 133,
+    "successfulTransactions": 130,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 99,
+      "wallet": 19,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-05-03",
+    "gmv": 20282,
+    "transactionCount": 139,
+    "successfulTransactions": 136,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 104,
+      "wallet": 20,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-05-04",
+    "gmv": 19073,
+    "transactionCount": 132,
+    "successfulTransactions": 129,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 99,
+      "wallet": 19,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-05-05",
+    "gmv": 17433,
+    "transactionCount": 123,
+    "successfulTransactions": 120,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 92,
+      "wallet": 18,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-05-06",
+    "gmv": 18191,
+    "transactionCount": 127,
+    "successfulTransactions": 124,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 95,
+      "wallet": 19,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-05-07",
+    "gmv": 19949,
+    "transactionCount": 144,
+    "successfulTransactions": 141,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 108,
+      "wallet": 21,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-05-08",
+    "gmv": 18664,
+    "transactionCount": 141,
+    "successfulTransactions": 138,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 105,
+      "wallet": 21,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-05-09",
+    "gmv": 17301,
+    "transactionCount": 146,
+    "successfulTransactions": 143,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 109,
+      "wallet": 21,
+      "card": 16
+    }
+  },
+  {
+    "date": "2026-05-10",
+    "gmv": 17528,
+    "transactionCount": 145,
+    "successfulTransactions": 142,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 108,
+      "wallet": 21,
+      "card": 16
+    }
+  },
+  {
+    "date": "2026-05-11",
+    "gmv": 16798,
+    "transactionCount": 125,
+    "successfulTransactions": 122,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 93,
+      "wallet": 18,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-05-12",
+    "gmv": 20049,
+    "transactionCount": 125,
+    "successfulTransactions": 122,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 93,
+      "wallet": 18,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-05-13",
+    "gmv": 18174,
+    "transactionCount": 147,
+    "successfulTransactions": 144,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 110,
+      "wallet": 22,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-05-14",
+    "gmv": 18873,
+    "transactionCount": 149,
+    "successfulTransactions": 146,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 111,
+      "wallet": 22,
+      "card": 16
+    }
+  },
+  {
+    "date": "2026-05-15",
+    "gmv": 17060,
+    "transactionCount": 146,
+    "successfulTransactions": 143,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 109,
+      "wallet": 21,
+      "card": 16
+    }
+  },
+  {
+    "date": "2026-05-16",
+    "gmv": 18908,
+    "transactionCount": 127,
+    "successfulTransactions": 124,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 95,
+      "wallet": 19,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-05-17",
+    "gmv": 17355,
+    "transactionCount": 149,
+    "successfulTransactions": 146,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 111,
+      "wallet": 22,
+      "card": 16
+    }
+  },
+  {
+    "date": "2026-05-18",
+    "gmv": 17523,
+    "transactionCount": 128,
+    "successfulTransactions": 125,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 96,
+      "wallet": 19,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-05-19",
+    "gmv": 18970,
+    "transactionCount": 137,
+    "successfulTransactions": 134,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 102,
+      "wallet": 20,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-05-20",
+    "gmv": 20256,
+    "transactionCount": 137,
+    "successfulTransactions": 134,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 102,
+      "wallet": 20,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-05-21",
+    "gmv": 17298,
+    "transactionCount": 140,
+    "successfulTransactions": 137,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 105,
+      "wallet": 21,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-05-22",
+    "gmv": 20941,
+    "transactionCount": 142,
+    "successfulTransactions": 139,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 106,
+      "wallet": 21,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-05-23",
+    "gmv": 18348,
+    "transactionCount": 141,
+    "successfulTransactions": 138,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 105,
+      "wallet": 21,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-05-24",
+    "gmv": 17533,
+    "transactionCount": 124,
+    "successfulTransactions": 121,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 93,
+      "wallet": 18,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-05-25",
+    "gmv": 20660,
+    "transactionCount": 141,
+    "successfulTransactions": 138,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 105,
+      "wallet": 21,
+      "card": 15
+    }
+  },
+  {
+    "date": "2026-05-26",
+    "gmv": 18985,
+    "transactionCount": 131,
+    "successfulTransactions": 128,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 98,
+      "wallet": 19,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-05-27",
+    "gmv": 20850,
+    "transactionCount": 129,
+    "successfulTransactions": 126,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 96,
+      "wallet": 19,
+      "card": 14
+    }
+  },
+  {
+    "date": "2026-05-28",
+    "gmv": 16242,
+    "transactionCount": 128,
+    "successfulTransactions": 125,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 96,
+      "wallet": 19,
+      "card": 13
+    }
+  },
+  {
+    "date": "2026-05-29",
+    "gmv": 18589,
+    "transactionCount": 124,
+    "successfulTransactions": 121,
+    "failedTransactions": 3,
+    "paymentSplit": {
+      "upi": 93,
+      "wallet": 18,
+      "card": 13
+    }
+  }
+]

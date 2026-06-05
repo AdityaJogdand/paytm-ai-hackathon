@@ -1,0 +1,107 @@
+[
+  {
+    "barcode": "8901058862166",
+    "productName": "Maggi Noodles 70g",
+    "brand": "Nestle",
+    "category": "Snacks",
+    "sellingPrice": 15
+  },
+  {
+    "barcode": "8901058001015",
+    "productName": "Maggi Masala Noodles 140g",
+    "brand": "Nestle",
+    "category": "Snacks",
+    "sellingPrice": 30
+  },
+  {
+    "barcode": "8901030895487",
+    "productName": "Parle-G Biscuit",
+    "brand": "Parle",
+    "category": "Biscuits",
+    "sellingPrice": 10
+  },
+  {
+    "barcode": "8901491101198",
+    "productName": "Coca Cola 250ml",
+    "brand": "Coca Cola",
+    "category": "Beverages",
+    "sellingPrice": 20
+  },
+  {
+    "barcode": "8902080001453",
+    "productName": "Pepsi 250ml",
+    "brand": "Pepsi",
+    "category": "Beverages",
+    "sellingPrice": 20
+  },
+  {
+    "barcode": "8901719123456",
+    "productName": "Amul Taaza Milk 500ml",
+    "brand": "Amul",
+    "category": "Dairy",
+    "sellingPrice": 28
+  },
+  {
+    "barcode": "8901262000012",
+    "productName": "Amul Butter 100g",
+    "brand": "Amul",
+    "category": "Dairy",
+    "sellingPrice": 60
+  },
+  {
+    "barcode": "8901063010015",
+    "productName": "Lay's Classic Chips",
+    "brand": "Lay's",
+    "category": "Snacks",
+    "sellingPrice": 20
+  },
+  {
+    "barcode": "8906002480014",
+    "productName": "Kurkure Masala Munch",
+    "brand": "Kurkure",
+    "category": "Snacks",
+    "sellingPrice": 20
+  },
+  {
+    "barcode": "8901725001234",
+    "productName": "Good Day Biscuit",
+    "brand": "Britannia",
+    "category": "Biscuits",
+    "sellingPrice": 30
+  },
+  {
+    "barcode": "8901725123456",
+    "productName": "Marie Gold Biscuit",
+    "brand": "Britannia",
+    "category": "Biscuits",
+    "sellingPrice": 10
+  },
+  {
+    "barcode": "8906000123456",
+    "productName": "Tata Salt 1kg",
+    "brand": "Tata",
+    "category": "Groceries",
+    "sellingPrice": 28
+  },
+  {
+    "barcode": "8901030867891",
+    "productName": "Aashirvaad Atta 5kg",
+    "brand": "ITC",
+    "category": "Groceries",
+    "sellingPrice": 280
+  },
+  {
+    "barcode": "8901030823456",
+    "productName": "Sunfeast Yippee Noodles",
+    "brand": "ITC",
+    "category": "Snacks",
+    "sellingPrice": 15
+  },
+  {
+    "barcode": "8901725999999",
+    "productName": "Cadbury Dairy Milk",
+    "brand": "Cadbury",
+    "category": "Chocolate",
+    "sellingPrice": 40
+  }
+]
